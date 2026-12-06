@@ -1,0 +1,8 @@
+*.tfstate, *.tfstate.*             # Ignore Terraform state files
+.terraform/                        # Ignore Terraform directory
+*.tfplan                           # Ignore Terraform plan files
+.tfvars                            # Ignore Terraform variable files
+.terraform.tfstate.lock.info       # Ignore Terraform state lock files
+.DS_Store                          # Ignore macOS directory
+Thumbs.db                          # Ignore Windows thumbnail cache
+.vscode/                           # Ignore VS Code directory
