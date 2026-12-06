@@ -1,8 +1,15 @@
-*.tfstate, *.tfstate.*             # Ignore Terraform state files
+*.tfstate                         # Ignore Terraform state files
+*.tfstate.*                         # Ignore Terraform state backup files
 .terraform/                        # Ignore Terraform directory
 *.tfplan                           # Ignore Terraform plan files
-.tfvars                            # Ignore Terraform variable files
+*.tfvars                          # Ignore Terraform variable files
+*.tfvars.json                       # Ignore Terraform variable JSON files
+!*.tfvars.example                   # Exception: example files ARE committed
 .terraform.tfstate.lock.info       # Ignore Terraform state lock files
 .DS_Store                          # Ignore macOS directory
 Thumbs.db                          # Ignore Windows thumbnail cache
 .vscode/                           # Ignore VS Code directory
+
+crash.log                          # Terraform crash logs
+.idea/                             # JetBrains IDE
+*.tfstate.backup                   # State backups
