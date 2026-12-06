@@ -1,0 +1,28 @@
+version: 2
+
+updates:
+  - package-ecosystem: "terraform"
+    directory: "/terraform/environments/us-west-2"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    groups:
+      us-west-2:
+        patterns:
+          - "*"
+        update-types: ["minor", "patch"]
+    labels: ["dependencies", "terraform", "us-west-2"]
+
+  - package-ecosystem: "terraform"
+    directory: "/terraform/environments/us-east-1"
+    schedule:
+      interval: "weekly"
+      day: "tuesday" 
+    open-pull-requests-limit: 5
+    groups:
+      us-east-1:
+        patterns:
+          - "*"     
+        update-types: ["minor", "patch"]
+    labels: ["dependencies", "terraform", "us-east-1"]
