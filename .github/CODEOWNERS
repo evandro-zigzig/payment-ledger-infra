@@ -1,0 +1,13 @@
+*                                    @evandro-infra
+
+/.github/                            @evandro-infra
+/.github/workflows                   @evandro-infra
+
+/terraform/modules/                  @evandro-infra
+/terraform/environments/             @evandro-infra
+/terraform/bootstrap/                @evandro-infra
+
+/argocd/                              @evandro-infra
+/gitops/                              @evandro-infra
+   
+/.github/CODEOWNERS                  @evandro-infra
